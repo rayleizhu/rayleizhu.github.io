@@ -12,8 +12,15 @@
     <generator>Hugo -- 0.146.0</generator>
     <language>en</language>
     <copyright>ZHU Lei </copyright>
-    <lastBuildDate>Fri, 11 Sep 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 27 Nov 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.rayleizhu.com/pubs/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Native Position Reindexing for Sparse Attention</title>
+      <link></link>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      <guid></guid>
+      <description>&lt;p&gt;Makes position reindexing native to sparse-attention training with RiRoPE, improving long-context modeling while preserving efficient attention computation.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>SAS: Simple Attention Sparsification via End-to-End Optimization of Context Ranking</title>
       <link></link>
